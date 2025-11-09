@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PayPal Business Button</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f9f9f9;
+    }
+
+    .paypal-button-container {
+      background-color: #fff;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .paypal-title {
+      font-size: 24px;
+      margin-bottom: 15px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="paypal-button-container">
+    <div class="paypal-title">Pay with PayPal</div>
+    <div id="paypal-button-container"></div>
+  </div>
+
+  <!-- PayPal SDK -->
+  <script src="https://www.paypal.com/sdk/js?client-id=BAAkN1FPFWQJ-MerKDB4NlhHRcT7Nokp9vrGg17Kb3oUx0VtLjcPHZWBDyDOIWJDL2UWD39NM3cW6VKt4E&components=hosted-buttons&disable-funding=venmo&currency=USD"></script>
+
+  <script>
+    paypal.HostedButtons({
+      hostedButtonId: "VGU7SDQKPKYVY"
+    }).render("#paypal-button-container");
+  </script>
+
+</body>
+</html>
